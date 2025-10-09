@@ -6,7 +6,7 @@ import cors from 'cors'
 import morgan from 'morgan'
 import {dirname} from 'path' // ayuda a escribir nombre de directorio
 import { fileURLToPath } from 'url'// estos dos me van ayudar a construir una ruta de a donde esta mi archivo html
-
+import './dbconfigs.js'
 
 export default class Server{
     constructor(){
