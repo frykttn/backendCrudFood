@@ -1,13 +1,16 @@
 import { Router } from "express";
 /*
- PATH
+GET
+POST
+ PATH O PUT
  DELETE
  */
 
-const router = Router()
+const router = Router();
 
-router.route('/').get((req,res)=>{
-    console.log('desde el controlador de prueba')
-})
+router.route("/test").get((req, res) => {
+  console.log("desde el controlador de prueba");
+  res.send('Prueba desde el controlador')
+});
 
-export default router
+export default router;
